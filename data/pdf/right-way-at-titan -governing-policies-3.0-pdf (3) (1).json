@@ -1,0 +1,52 @@
+{
+    "title": "Right Way @ Titan - Governing Policies on Ethical Conduct (Version 3.0)",
+    "page_offset": 2,
+    "skip_pdf_pages": [],
+    "policies": [
+        {
+            "name": "Managing Director's Message",
+            "start": 3,
+            "end": 4
+        },
+        {
+            "name": "Tata Code of Conduct (2015) - Abridged",
+            "start": 5,
+            "end": 8
+        },
+        {
+            "name": "Communication of TCoC and Governing Policies at Titan",
+            "start": 9,
+            "end": 13
+        },
+        {
+            "name": "Policy on Gifting and Hospitality (Including Corrupt Acts)",
+            "start": 15,
+            "end": 27
+        },
+        {
+            "name": "Policy Guidelines against Financial Misdemeanors",
+            "start": 29,
+            "end": 31
+        },
+        {
+            "name": "Policy on Conflict of Interest",
+            "start": 33,
+            "end": 43
+        },
+        {
+            "name": "Guidelines for Receiving Honorariums",
+            "start": 45,
+            "end": 47
+        },
+        {
+            "name": "Whistle Blower Policy",
+            "start": 49,
+            "end": 58
+        },
+        {
+            "name": "Policy on Prevention of Sexual Harassment at Workplace (POSH)",
+            "start": 59,
+            "end": 85
+        }
+    ]
+}
