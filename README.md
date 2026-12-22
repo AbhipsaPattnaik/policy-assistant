@@ -37,72 +37,59 @@ Current Features
 - Hybrid search using Reciprocal Rank Fusion (RRF).
 - Retrieval of relevant policy sections with source metadata.
 
-Project Architecture
+## Project Architecture
 
-PDF Documents
-     |
-     v
-PDF Ingestion & Preprocessing
-     |
-     v
-Document Chunking
-     |
-     v
-Text Embeddings
-     |
-     v
-ChromaDB Vector Store
-     |
-     v
-User Query
-     |
-     +------------------+
-     |                  |
-     v                  v
-Semantic Search      BM25 Search
-     |                  |
-     +--------+---------+
-              |
-              v
-     Reciprocal Rank Fusion
-              |
-              v
-     Ranked Relevant Chunks
-              |
-              v
-        Retrieved Context
+```mermaid
+flowchart TD
+    A[PDF Documents] --> B[PDF Ingestion & Preprocessing]
+    B --> C[Document Chunking]
+    C --> D[Text Embeddings]
+    D --> E[(ChromaDB Vector Store)]
 
-Project Structure
+    F[User Query] --> G[Hybrid Search]
 
+    G --> H[Semantic Search]
+    G --> I[BM25 Search]
+
+    H --> J[Reciprocal Rank Fusion]
+    I --> J
+
+    J --> K[Ranked Relevant Chunks]
+    K --> L[Retrieved Context]
+```
+
+## Project Structure
+
+```text
 policy-assistant/
-|
-|-- app/
-|   |-- config.py
-|   |-- ingest.py
-|   |-- chunking.py
-|   |-- embedding.py
-|   |-- retrieval.py
-|   |-- search.py
-|   |-- query.py
-|   |-- main.py
-|
-|-- scripts/
-|   |-- rebuild_index.py
-|
-|-- data/
-|   |-- pdf/
-|   |-- processed/
-|
-|-- chroma_db/
-|-- evals/
-|-- ui/
-|
-|-- .env
-|-- .gitignore
-|-- pyproject.toml
-|-- requirements.txt
-|-- README.md
-
+│
+├── app/
+│   ├── config.py
+│   ├── ingest.py
+│   ├── chunking.py
+│   ├── embedding.py
+│   ├── retrieval.py
+│   ├── search.py
+│   ├── query.py
+│   └── main.py
+│
+├── scripts/
+│   └── rebuild_index.py
+│
+├── data/
+│   ├── pdf/
+│   └── processed/
+│
+├── chroma_db/
+├── evals/
+├── ui/
+│
+├── .env
+├── .gitignore
+├── pyproject.toml
+├── requirements.txt
+└── README.md
+```
 Setup and Installation
 
 1. Clone the repository:
@@ -149,4 +136,4 @@ The goal is to develop a reliable Agentic RAG-based assistant that can understan
 
 ---
 
-Note: The original policy PDF and generated vector database are excluded from this public repository. Users must provide the required source document before rebuilding the index.
+Note: The original policy PDF and generated vector database are excluded from this public repository. Users must provide the required source document before rebuilding the index.git 
