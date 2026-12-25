@@ -1,44 +1,51 @@
 # Python-generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
+*$py.class
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
 # Virtual environments
-.venv
-
+.venv/
+venv/
 
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
+credentials.json
+token.json
 
-# Virtual environment
-.venv/
-venv/
-
-# Python cache files
-__pycache__/
-*.py[cod]
-
-# ChromaDB vector database
+# Databases and checkpoints
 chroma_db/
+database/company_policy_assistant.db
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
 
-# Generated processed documents
+# Generated data and source documents
 data/processed/
+*.pdf
+agent_graph.png
+agentic_rag_graph.png
 
-# Original PDF documents (copyrighted source)
-data/pdf/*.pdf
-
-# IDE files
-.vscode/
-
-# Testing and linting cache
+# Testing, coverage, and linting caches
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
 
 # OS files
 .DS_Store

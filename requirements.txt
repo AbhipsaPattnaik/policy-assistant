@@ -16,3 +16,8 @@ requests
 mcp
 langchain-mcp-adapters
 rank-bm25
+grandalf
+langgraph-checkpoint-sqlite
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
